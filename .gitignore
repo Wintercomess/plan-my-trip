@@ -1,4 +1,4 @@
-# never commit secrets or local junk
+# never commit secrets, local junk, or build artifacts
 .env
 .streamlit/credentials.toml
 __pycache__/
@@ -6,3 +6,6 @@ __pycache__/
 AppData/
 *.tmp
 .~lock.*
+# report is submitted via Canvas, not stored in the code repo
+*.docx
+*.pdf
